@@ -1,0 +1,45 @@
+1. a plataforma deve ser para um estabrlecimento e não é feita para varios estabelecimento, deve ser 
+construida para uso individual.
+
+2. a entrega será uma por vêz porque é obvio um homem só fáz uma entrega por vêz, mas o entregador, 
+pode levar com ele outros produtos para entrega, as quais serão realizadas uma após a outra assim 
+sucessivamnete. o app deve calcular a rota para o entregador conforme os endereços que serão inseridos 
+no próprio app para que o app calcule e determine qual o percurso deve ser tomado. mas atenção caso haja necessidade 
+de modificar a ordem da entrega isso deve ser feito pelo funcionaário de balcão ou pelo adm usando o app para tal acção
+
+3. sobre repasse ao rentregador podemos ter algumas opções 1 "modo pagamento único" esse modo se refere a um pagasmmento
+único ao motoqueiro no final do espediente. 2 "modo km" esse modo sendo abilitado a entrega será calculada conforme a distancia do local de 
+venda até o cliente. a definição de valor por km será 
+feita pelo adm ou funcionário do balção o valor a ser pago ao entregador aparecerá no inicio do percurso e no final do percurso na sua tela 
+e será somado no app para receber do estabelecimento no final do expediente. por fim temos o "modo taxa única" nesse modo será acrecido no app pelo adm ou pelo balção 
+um var fixo por entrega esse valor aparecerá na também na tela incial do percurso assim como no valor por km e nos dois casos o entregador deve aceitar por meio de um botão no inicio 
+da entrega e conforma quando aparecer na tela no fim do percurso da nesma entrega e também será somada ás outras entregas já realizadas anteriormente no mesmo expediente. após o termino do expediente 
+do motoqueoiro sendo feito a soma total dos entregas ao receber por sua rotina deste dia deverá conforma o recebimento no app tanto do entregador quanto do balcão ou adma
+que terão acesso a tal função. lembrando que precisamos estabelecer uma modo de comunicação entre cliente, balcão e entregador entre sí. 
+
+4. sobre pagamento do cliente ao estabelecimento precisamos deixar uma chave pix para o cliente copiar e realizar o pagamento, também precisamos deixar um 
+campo para enviar para a plataforma um qrcode gerado na conta do estabelecimento ou gerar qrcode para pagamento e enviar ao cliente ou tmbém precisamos informa
+ ao entregador na finalização 
+da entrega assim que ele confirmar no app sua chegada até a resideência do cliente que o pagamento será feito em dinheiro, lembrando que na tela do balção 
+precisa ter assim como nos outros pagamentos a opção de selecionar o modo de pagamento se por pix, cartão ou dinheiro. sendo selecionado essa opção no blacão o app 
+do entregado deve conter essa informação assim que ele for desiguinado pelo estabelecimento para realizar essa entrega. ( se tiver dúvida sobre isso me pergunte). 
+
+
+5. sobre Cardápio usaremos o Próprio do nosso app.
+
+6. me explique o que é isso Gestão de Cardápios (3 modalidades)	Total	—	Própria loja (se permitido)	—	Visualização" se for definir preços e o que vai ser vendido ou inclusão de 
+um novo produto o operadpr deve ter acesso a cozinha só se o adm permitir.
+7. Painel PEDIDOS (fila centralizada e despacho)	Total	Total	—	 acho que a cozinha deve estar ciêntes dos pedidos que foram fechados e que já estão na fila 
+para serem preparados. e também deve informar no app quando o pedido estiver pronto.
+
+8. "App/Painel ENTREGADOR	Visualização" o operadorn deve acompanhar o entregador quando em rota assim como o proprietário
+se o pedido do cliente já for dado como pronto e coletado ele pode visualizar a localização 
+do motoboy se o motoboy já estiver em rota de entrega portando seu pedido. 
+9. "Extrato pessoal de entregas (somente corridas feitas)	Visualiza todos"  o operador deve saber quantas entregas cada motoboy fêz ele também deve ter acesso ao histórico de entrega do motoboy no mês. assim como o adm e o motoboy
+10. uma pergunta: é possível forçar o cliente a baixar esse sistema em seu celuar no primeiro acesso de maneira que fique fácil o acesso dela à plataforma do estabelecimento para novos pedido?
+11. toda a forma de confecção deste projeto deve seguir + ou- como foi feito a lija maria clara, nunes griff e o paine de gestão de cesar. quero dizer a hospedagem e banco de dados se é que me entende, quero tudo de forma gratuita no início.
+12. "Na mesma tela, permanece visível o card "Já montou seu pedido? Solicite sua entrega" com o botão "Enviar Pedido para Entrega", permitindo informar número do pedido na loja (opcional), resumo/itens ou foto do pedido, endereço de entrega e forma de pagamento." o número de pedido
+ deve ser gerado automáticamente pelo nosso app assim que o cliente finalizar ao chegar para o balcão seu pedido esse pedido deve gerar um sinal sonoro simples para o balcão ficar atento a novos pedidos. assim que o entregador finalizar a entrega dos pedidos que ele saiu para entregar 
+o app deve iformar a ele retorne ao estabelecimento para novas coletas e deve informar ao estabelecimento com texto e sinal sonoro a informaação " o motoqueiro "X" ja cocluiu sua rota e deve levar "x" minutos para retornar.
+13. o estaberlecimento pode disponibilizar entrega gratis para o cliente e cupons promocionais.
+
